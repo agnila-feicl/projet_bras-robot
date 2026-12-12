@@ -1,0 +1,25 @@
+# Configuration interne de STM32 VS Code
+.settings/
+
+# Fichiers temporaires
+*.tmp
+*.bak
+*.log
+
+# Fichiers générés par la compilation
+build/
+cmake-build-*/
+Debug/
+Release/
+
+# Fichiers compilés
+*.o
+*.a
+*.elf
+*.hex
+*.bin
+*.map
+
+# Fichiers système Windows
+Thumbs.db
+Desktop.ini
